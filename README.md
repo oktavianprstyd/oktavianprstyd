@@ -1,5 +1,7 @@
 # Oktavian Prasetya Adi
 
+![Typing animation: building useful AI systems, turning models into working products, and learning through projects](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2600&pause=900&color=58A6FF&width=580&lines=Building+useful+AI+systems;Turning+models+into+working+products;Learning+through+projects)
+
 **Informatics student · AI & software builder**
 
 I like turning experiments into things people can actually use: a model with a clear evaluation, an assistant with a review step, or a sensor system with a readable dashboard.
