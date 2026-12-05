@@ -1,33 +1,47 @@
-# Hi, I'm Oktavian Prasetya Adi 👋
+# Oktavian Prasetya Adi
 
-I'm an Informatics student at **Universitas Pembangunan Nasional “Veteran” Yogyakarta**. I enjoy building practical AI and software projects, from machine learning experiments to agent workflows and connected products.
+**Informatics student · AI & software builder**
 
-I care about the whole process: defining the problem, building a working prototype, evaluating what actually works, and explaining the limits honestly.
+I like turning experiments into things people can actually use: a model with a clear evaluation, an assistant with a review step, or a sensor system with a readable dashboard.
 
-## What I'm working on
+```text
+> current_focus
+  applied AI · machine learning · agent workflows · connected products
 
-- **AI assistants and agent systems** — intent routing, retrieval, tool integration, and reviewable workflows.
-- **Machine learning** — computer vision and tabular modeling, with attention to evaluation and reproducibility.
-- **Software and IoT** — connecting devices, data pipelines, APIs, and interfaces.
+> working_style
+  define the problem → build a prototype → test the result → explain the limits
+```
 
-## Selected projects
+## Selected work
 
-| Project | What I built or explored |
+### Machine learning & data science
+
+| Project | The interesting part |
 | --- | --- |
-| [Online Shopper Purchase Intention](https://github.com/oktavianprstyd/MauArgonAtauAstra) | Compared SVM and Random Forest models, tuned decision thresholds, and evaluated purchase-class performance on session data. Team project. |
-| **Sultaf Smart Procurement** | Building an AI service prototype for reviewable purchasing drafts, intent classification, and source-grounded answers. Current evaluation uses synthetic data. Team project. |
-| **BAYU Wind Monitor** | Helped develop a wind-monitoring system that connects sensors and ESP32 devices to MQTT, data storage, and a web dashboard. Team project. |
-| **Footwear Image Classification** | Trained and evaluated a CNN for shoe, sandal, and boot images, then exported it for TensorFlow Lite and TensorFlow.js. |
+| [Online Shopper Purchase Intention](https://github.com/oktavianprstyd/MauArgonAtauAstra) | Predicted purchase intent from browsing sessions; compared SVM and Random Forest and tuned the decision threshold against purchase-class F1. **Team project.** |
+| [DS_JOINTS](https://github.com/oktavianprstyd/DS_JOINTS) | Built and tested forecasting pipelines for cinema ticket sales on days 4–10 using early sales, feature engineering, validation, and model calibration. **Team competition project.** |
+| **Footwear Image Classification** | Trained a CNN to classify shoes, sandals, and boots; evaluated predictions and exported the model to TensorFlow Lite and TensorFlow.js. |
 
-I also explore **generative image workflows** with Stable Diffusion inference controls, inpainting, and outpainting. My agent work includes local project-context tools and multi-device workflow experiments.
+### AI systems & connected products
 
-## Tools I use
+| Project | The interesting part |
+| --- | --- |
+| **Sultaf Smart Procurement** | Prototyped an AI service that routes requests, retrieves supporting information, and prepares purchasing drafts for a human to review. Its current evaluation uses **synthetic data**. **Team project.** |
+| **BAYU Wind Monitor** | Helped develop a sensor-to-dashboard system using ESP32 devices, MQTT, storage, and a web interface for wind speed and direction. **Team project.** |
+| [Cryptography Toolkit](https://github.com/oktavianprstyd/Kriptografi) | Built the Vernam stream cipher module in a team Streamlit app that demonstrates classical and modern cryptography step by step. |
 
-`Python` · `TensorFlow` · `scikit-learn` · `FastAPI` · `JavaScript` · `Next.js` · `Git`
+## In the lab
 
-## Find me
+- **Agent workflows:** exploring local project-context tools and multi-device agent coordination, including code review loops.
+- **Generative images:** experimenting with Stable Diffusion inference settings, scheduler choices, inpainting, and outpainting.
+- **Better delivery:** turning notebooks and prototypes into reproducible, understandable project stories.
 
-- [LinkedIn](https://www.linkedin.com/in/oktvnprstyd/)
-- [GitHub repositories](https://github.com/oktavianprstyd?tab=repositories)
+## Toolkit
 
-Always learning, building, and improving the next iteration.
+`Python` · `scikit-learn` · `TensorFlow` · `FastAPI` · `JavaScript` · `Next.js` · `Git` · `ESP32 / MQTT`
+
+## About me
+
+I'm studying Informatics at **Universitas Pembangunan Nasional “Veteran” Yogyakarta**. Across coursework, ASAH, and team projects, I'm most interested in the space where data, software, and useful interfaces meet. I care about clear contribution notes and honest evaluation as much as a polished demo.
+
+**Find me:** [LinkedIn](https://www.linkedin.com/in/oktvnprstyd/) · [All repositories](https://github.com/oktavianprstyd?tab=repositories)
