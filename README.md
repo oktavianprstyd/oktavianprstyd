@@ -22,7 +22,8 @@ I like turning experiments into things people can actually use: a model with a c
 | --- | --- |
 | [Online Shopper Purchase Intention](https://github.com/oktavianprstyd/MauArgonAtauAstra) | Predicted purchase intent from browsing sessions; compared SVM and Random Forest and tuned the decision threshold against purchase-class F1. **Team project.** |
 | [DS_JOINTS](https://github.com/oktavianprstyd/DS_JOINTS) | Built and tested forecasting pipelines for cinema ticket sales on days 4–10 using early sales, feature engineering, validation, and model calibration. **Team competition project.** |
-| **Footwear Image Classification** | Trained a CNN to classify shoes, sandals, and boots; evaluated predictions and exported the model to TensorFlow Lite and TensorFlow.js. |
+| [Footwear Image Classification](https://github.com/oktavianprstyd/footwear-image-classification) | Trained a CNN to classify shoes, sandals, and boots; evaluated predictions and exported the model to TensorFlow Lite and TensorFlow.js. |
+| [Graph-Based Diabetes Classification](https://github.com/oktavianprstyd/graph-disease-prediction) | Compared demographic and patient-graph features on the MIMIC-III Demo dataset; documented the small sample and evaluation limits. |
 
 ### AI systems & connected products
 
@@ -35,7 +36,7 @@ I like turning experiments into things people can actually use: a model with a c
 ## In the lab
 
 - **Agent workflows:** exploring local project-context tools and multi-device agent coordination, including code review loops.
-- **Generative images:** experimenting with Stable Diffusion inference settings, scheduler choices, inpainting, and outpainting.
+- **Generative images:** experimenting with Stable Diffusion inference settings, scheduler choices, inpainting, and outpainting in [Diffusion Image Lab](https://github.com/oktavianprstyd/diffusion-image-lab).
 - **Better delivery:** turning notebooks and prototypes into reproducible, understandable project stories.
 
 ## Toolkit
